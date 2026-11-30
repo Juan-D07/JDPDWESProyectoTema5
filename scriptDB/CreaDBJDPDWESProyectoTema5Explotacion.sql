@@ -1,4 +1,3 @@
-USE DBJDPDWESProyectoTema5;
 
 --creacion de tabla de usuarios
 CREATE TABLE IF NOT EXISTS T01_Usuario (

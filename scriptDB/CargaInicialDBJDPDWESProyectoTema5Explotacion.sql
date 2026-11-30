@@ -1,4 +1,3 @@
-USE DBJDPDWESProyectoTema5;
 
 --Insercion de usuarios
 INSERT INTO T01_Usuario  VALUES

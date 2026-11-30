@@ -1,6 +1,3 @@
-USE mysql;
--- eliminacion de usuarios
-DROP USER IF EXISTS 'userJDPDWESProyectoTema5'@'%';
--- eliminacion de base de datos
-DROP DATABASE IF EXISTS DBJDPDWESProyectoTema5;
 
+-- ELIMINAR DATOS DE LA TABLA
+TRUNCATE TABLE T01_Usuario;
